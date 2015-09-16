@@ -1,1 +1,1 @@
-Welcome to the LearningDirectX11OnWindows10 wiki!
+Windows 10とVisual Studio 2015でDirectX 11のコードを書いています．
